@@ -29,47 +29,47 @@
 
 <script>
 
-async function loadData(){
+async function loadData() {
 
-const { data, error } = await supabaseClient
-  .from("pusaka")
-  .select("*");
+    const { data, error } = await supabaseClient
+        .from("pusaka")
+        .select("*");
 
-console.log("DATA:", data);
-console.log("ERROR:", error);
+    console.log("DATA:", data);
+    console.log("ERROR:", error);
 
-if(error){
-    document.getElementById("data").innerHTML = error.message;
-    return;
-}
-let html="";
+    if (error) {
+        document.getElementById("data").innerHTML =
+            "<pre>" + JSON.stringify(error, null, 2) + "</pre>";
+        return;
+    }
 
-data.forEach(item=>{
+    if (!data || data.length === 0) {
+        document.getElementById("data").innerHTML =
+            "Data pusaka masih kosong.";
+        return;
+    }
 
-html+=`
+    let html = "";
 
-<div style="border:1px solid #ccc;padding:15px;margin:10px">
+    data.forEach(item => {
 
-<h2>${item.nama}</h2>
+        html += `
+        <div style="border:1px solid #ccc;padding:15px;margin:10px">
+            <h2>${item.nama}</h2>
+            <p>Kode : ${item.kode}</p>
+            <p>Asal : ${item.asal_daerah}</p>
+            <img src="${item.foto_url}" width="250">
+        </div>
+        `;
 
-<p>Kode : ${item.kode}</p>
+    });
 
-<p>Asal : ${item.asal_daerah}</p>
-
-<img src="${item.foto_url}" width="250">
-
-</div>
-
-`;
-
-});
-
-document.getElementById("data").innerHTML=html;
+    document.getElementById("data").innerHTML = html;
 
 }
 
 loadData();
-
 </script>
 
 </body>
