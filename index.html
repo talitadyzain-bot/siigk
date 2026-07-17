@@ -32,19 +32,16 @@
 async function loadData(){
 
 const { data, error } = await supabaseClient
-.from("pusaka")
-.select("*");
-console.log(data);
-console.log(error);
+  .from("pusaka")
+  .select("*");
+
+console.log("DATA:", data);
+console.log("ERROR:", error);
 
 if(error){
-
-document.getElementById("data").innerHTML=error.message;
-
-return;
-
+    document.getElementById("data").innerHTML = error.message;
+    return;
 }
-
 let html="";
 
 data.forEach(item=>{
