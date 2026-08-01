@@ -1,0 +1,253 @@
+/* =========================
+   SIIGK DETAIL STYLE
+   Tema Kayu - Emas - Hitam
+========================= */
+
+
+/* Background halaman */
+
+body {
+
+    background:
+    linear-gradient(
+        rgba(70,40,20,0.08),
+        rgba(0,0,0,0.08)
+    ),
+    #f5efe6;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+
+/* Navbar */
+
+.navbar {
+
+    background:
+    linear-gradient(
+        90deg,
+        #1b1b1b,
+        #3a2412
+    ) !important;
+
+}
+
+
+
+.navbar-brand {
+
+    font-family:
+    'Playfair Display',
+    serif;
+
+    color:#d4af37 !important;
+
+    font-size:22px;
+
+}
+
+
+
+/* Card utama */
+
+.card {
+
+    background:#fffdf8;
+
+    border:
+
+    1px solid rgba(212,175,55,.25);
+
+}
+
+
+
+/* Foto pusaka */
+
+#fotoPusaka {
+
+    border:
+
+    8px solid #2b1a0f;
+
+    padding:8px;
+
+    background:#fff;
+
+}
+
+
+
+/* Nama pusaka */
+
+#namaPusaka {
+
+    font-family:
+    'Playfair Display',
+    serif;
+
+    color:#3b2412;
+
+    letter-spacing:.5px;
+
+}
+
+
+
+/* Deskripsi */
+
+#deskripsi {
+
+    font-size:15px;
+
+}
+
+
+
+/* Card informasi */
+
+.card.bg-light {
+
+
+    background:
+    linear-gradient(
+        145deg,
+        #fff,
+        #f4ead7
+    ) !important;
+
+
+    border-left:
+
+    5px solid #d4af37 !important;
+
+
+}
+
+
+
+/* Judul bagian */
+
+h3,
+h4 {
+
+
+    font-family:
+    'Playfair Display',
+    serif;
+
+
+    color:#4a2c16;
+
+
+}
+
+
+
+/* Label data */
+
+strong {
+
+    color:#222;
+
+}
+
+
+
+/* Isi data */
+
+span {
+
+    color:#555;
+
+}
+
+
+
+/* Garis pembatas */
+
+hr {
+
+    border:
+
+    1px solid #d4af37;
+
+    opacity:.5;
+
+}
+
+
+
+/* Tombol kembali */
+
+.btn-dark {
+
+
+    background:#21150c;
+
+    border:none;
+
+}
+
+
+
+.btn-dark:hover {
+
+
+    background:#d4af37;
+
+    color:#1b1b1b;
+
+}
+
+
+
+/* QR */
+
+#qrcode {
+
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+
+
+/* Paragraf sejarah dll */
+
+#sejarah,
+#filosofi,
+#makna,
+#catatan {
+
+
+    line-height:1.8;
+
+    text-align:justify;
+
+    color:#444;
+
+}
+
+
+
+/* Efek hover */
+
+.card.bg-light:hover {
+
+
+    transform:translateY(-3px);
+
+    transition:.3s;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.12);
+
+}

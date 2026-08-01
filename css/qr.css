@@ -1,0 +1,85 @@
+body{
+    background:#f5f3ee;
+}
+
+
+.qr-card{
+
+    max-width:400px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin:auto;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+}
+
+
+.galeri{
+
+    color:#777;
+
+}
+
+
+#qrcode{
+
+    width:250px;
+
+    height:250px;
+
+    margin:20px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+#qrcode img,
+#qrcode canvas{
+
+    margin:auto;
+
+}
+
+
+.info{
+
+    background:#f1f1f1;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    text-align:left;
+
+}
+
+
+.scan-text{
+
+    font-size:14px;
+
+    color:#666;
+
+}

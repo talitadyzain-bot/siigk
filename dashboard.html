@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard SIIGK</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container">
+
+<span class="navbar-brand">
+
+⚔ Dashboard SIIGK
+
+</span>
+
+<a href="index.html" class="btn btn-outline-light">
+
+Website
+
+</a>
+
+</div>
+
+</nav>
+
+<button onclick="logout()" class="btn btn-danger">
+    Logout
+</button>
+
+<div class="container py-5">
+
+<h2 class="mb-4">
+
+Halo Admin 👋
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h5>Total Pusaka</h5>
+
+<h2 id="totalPusaka">0</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h5>Jenis Pusaka</h5>
+
+<h2 id="totalJenis">0</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h5>QR Aktif</h5>
+
+<h2 id="totalQR">0</h2>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="container mt-5">
+
+    <div class="row g-4">
+
+        <div class="col-lg-6">
+
+            <div class="table-card">
+
+                <h4>Distribusi Jenis Pusaka</h4>
+
+                <canvas id="jenisChart"></canvas>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <div class="table-card">
+
+                <h4>Koleksi per Jenis</h4>
+
+                <canvas id="barChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="d-flex justify-content-between align-items-center mt-5">
+
+<h3>Data Koleksi</h3>
+
+<a href="tambah.html"
+class="btn btn-dark">
+
++ Tambah Pusaka
+
+</a>
+
+</div>
+
+<div class="table-responsive mt-3">
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Kode</th>
+                <th>Nama</th>
+                <th>Jenis</th>
+                <th>Tahun</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablePusaka">
+        </tbody>
+    </table>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/supabase.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
