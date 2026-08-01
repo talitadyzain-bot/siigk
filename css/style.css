@@ -627,6 +627,18 @@ section{
 
 }
 
+.ki-jaya-container{
+    display:block !important;
+    visibility:visible !important;
+    opacity:1 !important;
+}
+
+.ki-jaya-premium{
+    display:block !important;
+    visibility:visible !important;
+    opacity:1 !important;
+}
+
 /*====================================================
     7. ABOUT SECTION
 ====================================================*/
